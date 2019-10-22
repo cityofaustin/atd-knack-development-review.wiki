@@ -1,4 +1,3 @@
-# TRANSPORTATION DSD: PROJECT MANAGER HELP GUIDE
 ## TABLE OF CONTENTS
 * Account Management
 * Add Development Review
@@ -121,47 +120,47 @@ _Note: Development Review cases do not have an automatic integration with AMANDA
 5. Click `Submit` button to save changes.
 
 ## UNASSIGNED REVIEWS
-1.	Once on the “Home” page: https://atd.knack.com/development-services#home/
-2.	Click the tab “Reviews” tab, “Development Review”
-3.	To the left of the “+ Add Development Review” button you will click on the “Unassigned Reviews” button  
-4.	This will show you a table of reviews that have not been assigned
-5.	You can assign them by clicking on the yellow highlighted “Assign Reviewer” field
+1. Once on the [Home](https://atd.knack.com/development-services#home/) page: https://atd.knack.com/development-services#home/
+2. Click the tab `Reviews` tab, `Development Review`
+3. To the left of the `+ Add Development Review` button you will click on the `Unassigned Reviews` button  
+4. This will show you a table of reviews that have not been assigned
+5. You can assign them by clicking on the yellow highlighted `Assign Reviewer` field
 
 ## ADVANCED SEARCH
-1.	Navigate to the “Home” page: https://atd.knack.com/finance-purchasing#home/
-2.	Click “Advanced Search” or navigate: https://atd.knack.com/development-services#advanced-search/ 
-3.	Select “Search | Reviews” or “Search | Comments”
-4.	On the “Search | Reviews” page: this allows you to enter query to search for more detailed information on development reviews.
-5.	Fields that are searchable are: 
-•	Keyword Search: broad search field, anything typed in will be searched for (i.e. text, numbers)
-•	AMANDA ROW ID: AMANDA ROW ID
-•	Site Plan #: The site plan referenced in AMANDA
-•	Project Name: AMANDA Project Name
-•	TIA: Yes or No, there is a Traffic Impact Analysis on this site plan
-•	Off-Site Mitigation: Yes or No, there is an Off-Site Mitigation on this site plan
-•	Address: Type any part of the address in this field to search
-•	Area: Select which ATD Engineer Areas you’re looking for
-•	Vision Teams: Select which Vision teams have been selected of this site plan review
-•	Case Status: Can select from the case statuses OPEN/CLOSED/ON HOLD
-•	Instructions Notes: Type any part of the instructions notes in this field to search for keyword
-6.	On the “Search | Comments” page: this allows you to enter query to search for more detailed information on review comments.
-7.	Fields that are searchable are: 
-•	Keyword Search: broad search field, anything typed in will be searched for (i.e. text, numbers)
-•	Development Review: Can select one or multiple development reviews in the system
-•	Cycle #: Can choose which cycle review # 
-•	AMANDA ROW ID: AMANDA ROW ID
-•	Site Plan #: The site plan referenced in AMANDA
-•	Address: Type any part of the address in this field to search
-•	Requested By: Search by Project Manager name listed in system
-•	Assigned Reviewer: Search by Reviewer name listed in system
-•	Vision Team: Select which Vision teams have been selected of this site plan review
-•	Review Comment: Type any part of the review comment in this field to search for key words
-•	Review Status: Can select from the review comment statuses (PENDING REVIEW, REVIEW COMPLETE, NO RESPONSE RECEIVED, CANCELLED)
-•	Due Date: Search a date field (short text)
-•	Completed Date: Search a date field (date/time)
+1. Navigate to the `Home`(https://atd.knack.com/development-services#home/) page: https://atd.knack.com/development-services#home/
+2. Click `Advanced Search`(https://atd.knack.com/development-services#advanced-search/) or navigate: https://atd.knack.com/development-services#advanced-search/ 
+3. Select `Search | Reviews” or “Search | Comments`
+4. On the `Search | Reviews` page: this allows you to enter query to search for more detailed information on development reviews.
+5. Fields that are searchable are: 
+* **Keyword Search**: broad search field, anything typed in will be searched for (i.e. text, numbers)
+* **AMANDA ROW ID**: AMANDA ROW ID
+* **Site Plan #**: The site plan referenced in AMANDA
+* **Project Name**: AMANDA Project Name
+* **TIA**: Yes or No, there is a Traffic Impact Analysis on this site plan
+* **Off-Site Mitigation**: Yes or No, there is an Off-Site Mitigation on this site plan
+* **Address**: Type any part of the address in this field to search
+* **Area**: Select which ATD Engineer Areas you’re looking for
+* **Vision Teams**: Select which Vision teams have been selected of this site plan review
+* **Case Status**: Can select from the case statuses OPEN/CLOSED/ON HOLD
+* **Instructions Notes**: Type any part of the instructions notes in this field to search for keyword
+6. On the `Search | Comments` page: this allows you to enter query to search for more detailed information on review comments.
+7. Fields that are searchable are: 
+* **Keyword Search**: broad search field, anything typed in will be searched for (i.e. text, numbers)
+* **Development Review**: Can select one or multiple development reviews in the system
+* **Cycle #**: Can choose which cycle review # 
+* **AMANDA ROW ID**: AMANDA ROW ID
+* **Site Plan #**: The site plan referenced in AMANDA
+* **Address**: Type any part of the address in this field to search
+* **Requested By**: Search by Project Manager name listed in system
+* **Assigned Reviewer**: Search by Reviewer name listed in system
+* **Vision Team**: Select which Vision teams have been selected of this site plan review
+* **Review Comment**: Type any part of the review comment in this field to search for key words
+* **Review Status**: Can select from the review comment statuses (`PENDING REVIEW`, `REVIEW COMPLETE`, `NO RESPONSE RECEIVED`, `CANCELLED`)
+* **Due Date**: Search a date field (short text)
+* **Completed Date**: Search a date field (date/time)
 
 ## MY REVIEWS
-1.	Once on the “Home” page: https://atd.knack.com/development-services#home/
-2.	Click the tab “Reviews” tab, “My Reviews”
-3.	“Needs Review” section will show you a table of requested reviews that have been assigned to you.
-4.	“Previously Reviewed” section will show you a table of reviews that have been assigned to you and completed or have lapsed and been put into a “No Response Received” status.
+1. Once on the “Home” page: https://atd.knack.com/development-services#home/
+2. Click the tab “Reviews” tab, “My Reviews”
+3. `Needs Review` section will show you a table of requested reviews that have been assigned to you.
+4. `Previously Reviewed` section will show you a table of reviews that have been assigned to you and completed or have lapsed and been put into a `No Response Received` status.
