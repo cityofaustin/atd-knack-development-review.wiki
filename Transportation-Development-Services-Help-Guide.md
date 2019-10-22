@@ -55,16 +55,16 @@ _Note: Development Review cases do not have an automatic integration with AMANDA
 1. Once on the “Home” page: https://atd.knack.com/development-services#home/
 2. Click the tab “Reviews” tab, “Development Review”
 3. Click the “+ Add Development Review” button to add the development review details.
-* **AMANDA ROW ID**: This is the AMANDA ROW ID from the AMANDA system, located on the folder tab (Required)
-* **Site Plan #**: Site Plan number from the AMANDA system (Required)
-* **Traffic Impact Analysis (TIA)**: (Yes/No) Whether or not the site has an associated TIA
-* **Off Site Mitigation? (Yes/No)** Whether or not the site has a mitigation for it
-* **Project Name**: The name of the project in the AMANDA system (Required)
-* **Address**: The address referenced in AMANDA. The app will automatically find the location and map it
-* **Area**: (North/Central/South) This is an ATD Engineer Area (Required)
-* **Instructions/Notes**: The project description, and any other info the Project Manager wants to convey to all users
-* **Attachment**: This is the physical file attachment
-* **Network Attachment Location**: The location of the attachments in a city’s network drive
+  * **AMANDA ROW ID**: This is the AMANDA ROW ID from the AMANDA system, located on the folder tab (Required)
+  * **Site Plan #**: Site Plan number from the AMANDA system (Required)
+  * **Traffic Impact Analysis (TIA)**: (Yes/No) Whether or not the site has an associated TIA
+  * **Off Site Mitigation? (Yes/No)** Whether or not the site has a mitigation for it
+  * **Project Name**: The name of the project in the AMANDA system (Required)
+  * **Address**: The address referenced in AMANDA. The app will automatically find the location and map it
+  * **Area**: (North/Central/South) This is an ATD Engineer Area (Required)
+  * **Instructions/Notes**: The project description, and any other info the Project Manager wants to convey to all users
+  * **Attachment**: This is the physical file attachment
+  * **Network Attachment Location**: The location of the attachments in a city’s network drive
 4. Click `Submit` button to save changes.
 
 ## EDIT DEVELOPMENT REVIEWS
